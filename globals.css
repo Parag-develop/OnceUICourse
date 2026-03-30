@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+
+    /* Once UI custom brand/accent palette */
+    --scheme-brand-100: #19060b;
+    --scheme-brand-200: #330d16;
+    --scheme-brand-300: #66182d;
+    --scheme-brand-400: #992544;
+    --scheme-brand-500: #cc3d61;
+    --scheme-brand-600: #ff5c7a;
+    --scheme-brand-700: #ff7e95;
+    --scheme-brand-800: #ff9fb1;
+    --scheme-brand-900: #ffc0cc;
+    --scheme-brand-1000: #ffd6dd;
+    --scheme-brand-1100: #ffe7eb;
+    --scheme-brand-1200: #fff5f7;
+    --scheme-brand-600-15: #ff5c7a26;
+    --scheme-brand-600-30: #ff5c7a4d;
+    --scheme-brand-600-50: #ff5c7a80;
+
+    --scheme-accent-100: var(--scheme-brand-100);
+    --scheme-accent-200: var(--scheme-brand-200);
+    --scheme-accent-300: var(--scheme-brand-300);
+    --scheme-accent-400: var(--scheme-brand-400);
+    --scheme-accent-500: var(--scheme-brand-500);
+    --scheme-accent-600: var(--scheme-brand-600);
+    --scheme-accent-700: var(--scheme-brand-700);
+    --scheme-accent-800: var(--scheme-brand-800);
+    --scheme-accent-900: var(--scheme-brand-900);
+    --scheme-accent-1000: var(--scheme-brand-1000);
+    --scheme-accent-1100: var(--scheme-brand-1100);
+    --scheme-accent-1200: var(--scheme-brand-1200);
+    --scheme-accent-600-15: var(--scheme-brand-600-15);
+    --scheme-accent-600-30: var(--scheme-brand-600-30);
+    --scheme-accent-600-50: var(--scheme-brand-600-50);
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: "Sora", "Avenir Next", "Segoe UI", sans-serif;
+    --font-mono: "IBM Plex Mono", "SFMono-Regular", monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0a0a0a;
+        --foreground: #ededed;
+    }
+}
+
+body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+}
